@@ -14,7 +14,7 @@
 ## 第二步：确认 Base URL 和模型名
 
 - 接口路径是 OpenAI 兼容格式：`POST /v1/chat/completions`，请求头 `Authorization: Bearer <你的Key>`。
-- Base URL 以你控制台里显示的为准（官网示例写的是占位符）。本仓库示例默认 `https://ttyai.cc/v1`，如果控制台显示的不同，改环境变量 `TTYAI_BASE_URL` 即可，不用改代码。
+- Base URL 实测确认（2026-12-26，账号控制台核对）：`https://ttyai.cc/v1`。若控制台以后变更，改环境变量 `TTYAI_BASE_URL` 即可，不用改代码。
 - 模型名以控制台模型列表为准，会变动。先跑 `examples/list_models.py` 看你账号能用哪些模型，再把模型名填进示例。
 - 2026-12-26 控制台实测快照：模型广场共 5 个模型（DeepSeek 2 个、GLM 1 个、GPT 2 个），分组倍率如 Deepseek低价 0.15x、Deepseek官转Key 0.275x、glm 0.3x、GPT 0.05x；`deepseek-v4.1-flash` 低价分组非高峰输入 ¥0.3/1M、输出 ¥1.2/1M，高峰（工作日 09:00-12:00、14:00-18:00）价格更高。价格和倍率会变动，以控制台为准。
 
@@ -24,7 +24,7 @@
 
 ```bash
 export TTYAI_API_KEY="sk-你的Key"
-export TTYAI_BASE_URL="https://ttyai.cc/v1"   # 以控制台显示为准
+export TTYAI_BASE_URL="https://ttyai.cc/v1"   # 2026-12-26 实测确认
 export TTYAI_MODEL="deepseek-v4.1-flash"   # 示例，2026-12-26 控制台实测可用
 ```
 
