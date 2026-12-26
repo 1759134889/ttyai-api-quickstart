@@ -1,7 +1,7 @@
 // Node.js 18+ 内置 fetch，零依赖：node examples/chat_node.mjs
 const baseUrl = process.env.TTYAI_BASE_URL || "https://ttyai.cc/v1";
 const apiKey = process.env.TTYAI_API_KEY;
-const model = process.env.TTYAI_MODEL || "在控制台复制模型名";
+const model = process.env.TTYAI_MODEL || "deepseek-v4.1-flash";
 
 const resp = await fetch(`${baseUrl}/chat/completions`, {
   method: "POST",

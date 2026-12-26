@@ -8,7 +8,7 @@ client = OpenAI(
     api_key=os.environ["TTYAI_API_KEY"],
 )
 resp = client.chat.completions.create(
-    model=os.environ.get("TTYAI_MODEL", "在控制台复制模型名"),
+    model=os.environ.get("TTYAI_MODEL", "deepseek-v4.1-flash"),
     messages=[{"role": "user", "content": "用一句话介绍你自己"}],
 )
 print(resp.choices[0].message.content)

@@ -5,7 +5,7 @@ import urllib.request
 
 BASE_URL = os.environ.get("TTYAI_BASE_URL", "https://ttyai.cc/v1")
 API_KEY = os.environ["TTYAI_API_KEY"]
-MODEL = os.environ.get("TTYAI_MODEL", "在控制台复制模型名")
+MODEL = os.environ.get("TTYAI_MODEL", "deepseek-v4.1-flash")
 
 payload = {
     "model": MODEL,
